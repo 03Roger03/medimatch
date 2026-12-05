@@ -1,0 +1,10 @@
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+# Node-RED credentials and runtime
+*_cred.json
+.flows*.json.backup
+node_modules/
